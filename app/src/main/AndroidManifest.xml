@@ -30,6 +30,12 @@
             android:name=".LeaderboardActivity"
             android:exported="false" />
 
+        <!-- Game and player screens are removed from the back stack once left. -->
+        <activity
+            android:name=".GameActivity"
+            android:exported="false"
+            android:noHistory="true" />
+
     </application>
 
 </manifest>
